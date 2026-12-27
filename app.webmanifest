@@ -1,0 +1,19 @@
+{
+ "name": "Gravebough",
+ "short_name": "Gravebough",
+ "lang": "de",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070b0b",
+ "theme_color": "#0a1110",
+ "icons": [
+  {
+   "src": "symbol.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
